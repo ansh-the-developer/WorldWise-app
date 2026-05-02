@@ -1,0 +1,160 @@
+{
+  "cities": [
+    {
+      "cityName": "Daneborg",
+      "country": "Greenland",
+      "emoji": "🇬🇱",
+      "date": "2026-05-01T10:29:37.674Z",
+      "notes": "bb",
+      "position": {
+        "lat": 81.39756171259263,
+        "lng": -62.22656250000001
+      },
+      "id": 98443198
+    },
+    {
+      "cityName": "Gwalior",
+      "country": "India",
+      "emoji": "🇮🇳",
+      "date": "2026-05-01T10:32:09.087Z",
+      "notes": "",
+      "position": {
+        "lat": 26.194034625742326,
+        "lng": 78.15673828125001
+      },
+      "id": 98443200
+    },
+    {
+      "cityName": "Herrera de los Navarros",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-05-01T10:33:01.880Z",
+      "notes": "",
+      "position": {
+        "lat": 41.2423300506723,
+        "lng": -1.0327148437500002
+      },
+      "id": 98443201
+    },
+    {
+      "cityName": "Andorra la Vella",
+      "country": "Andorra",
+      "emoji": "🇦🇩",
+      "date": "2026-05-01T10:34:37.259Z",
+      "notes": "",
+      "position": {
+        "lat": 42.49923084678018,
+        "lng": 1.5037536621093752
+      },
+      "id": 98443202
+    },
+    {
+      "cityName": "Canillo",
+      "country": "Andorra",
+      "emoji": "🇦🇩",
+      "date": "2026-05-01T10:38:22.809Z",
+      "notes": "s",
+      "position": {
+        "lat": 42.56303784872353,
+        "lng": 1.5916442871093752
+      },
+      "id": 98443203
+    },
+    {
+      "cityName": "Dharchula",
+      "country": "India",
+      "emoji": "🇮🇳",
+      "date": "2026-05-01T10:41:45.547Z",
+      "notes": "",
+      "position": {
+        "lat": 30.51442437600512,
+        "lng": 80.33203125
+      },
+      "id": 98443204
+    },
+    {
+      "cityName": "Lalkua",
+      "country": "India",
+      "emoji": "🇮🇳",
+      "date": "2026-05-01T10:42:41.303Z",
+      "notes": "",
+      "position": {
+        "lat": 29.117416618997474,
+        "lng": 79.44213867187501
+      },
+      "id": 98443205
+    },
+    {
+      "cityName": "Ghansali",
+      "country": "India",
+      "emoji": "🇮🇳",
+      "date": "2026-05-01T10:47:25.645Z",
+      "notes": "",
+      "position": {
+        "lat": 30.486550842588485,
+        "lng": 78.57700888595916
+      },
+      "id": 98443206
+    },
+    {
+      "cityName": "Lohaghat",
+      "country": "India",
+      "emoji": "🇮🇳",
+      "date": "2026-05-01T17:20:53.475Z",
+      "notes": "",
+      "position": {
+        "lat": 29.401974,
+        "lng": 80.092975
+      },
+      "id": 98443207
+    },
+    {
+      "cityName": "Lohaghat",
+      "country": "India",
+      "emoji": "🇮🇳",
+      "date": "2026-05-01T17:20:57.435Z",
+      "notes": "wer",
+      "position": {
+        "lat": 29.401974,
+        "lng": 80.092975
+      },
+      "id": 98443208
+    },
+    {
+      "cityName": "Jogindarnagar",
+      "country": "India",
+      "emoji": "🇮🇳",
+      "date": "2026-05-01T17:25:56.961Z",
+      "notes": "",
+      "position": {
+        "lat": 31.98944183792288,
+        "lng": 76.79273425483865
+      },
+      "id": 98443209
+    },
+    {
+      "cityName": "Jayaprithivi",
+      "country": "Nepal",
+      "emoji": "🇳🇵",
+      "date": "2026-05-02T09:34:26.430Z",
+      "notes": "",
+      "position": {
+        "lat": 29.552067875338825,
+        "lng": 81.19872808456422
+      },
+      "id": 98443210
+    },
+    {
+      "cityName": "Galve de Sorbe",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-05-02T09:38:45.925Z",
+      "notes": "",
+      "position": {
+        "lat": 41.230863785675815,
+        "lng": -3.2080078125000004
+      },
+      "id": 98443212
+    }
+  ]
+}
