@@ -1,5 +1,5 @@
 import { useNavigate } from "react-router-dom";
-import { useAuth } from "../contexts/FakeAuthContext";
+import { useAuth } from "../Contexts/FakeAuthContext";
 import { useEffect } from "react";
 
 function ProtectedRoutes({ children }) {
@@ -8,11 +8,12 @@ function ProtectedRoutes({ children }) {
 
   useEffect(
     function () {
-      if (!isAuthenticated) navigate("/");
+      if (!isAuthenticated) navigate("/login");
     },
     [isAuthenticated, navigate],
   );
-  return children;
+
+  return isAuthenticated ? children : null;
 }
 
 export default ProtectedRoutes;
